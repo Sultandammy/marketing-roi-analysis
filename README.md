@@ -52,6 +52,10 @@ Target variable:
 - TV advertising was statistically significant (p < 0.001).
 - Every additional unit invested in TV advertising was associated with approximately 3.56 additional units of Sales.
 
+## Regression Equation
+
+Sales = -0.13 + 3.56(TV)
+
 ## Business Recommendation
 
 TV advertising should receive priority in future marketing budget allocations.
